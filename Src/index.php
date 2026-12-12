@@ -1,3 +1,3 @@
 <?php
-echo  "Welcome to our IPT Semester Project!";
+echo   "Welcome to our IPT Semester Project!";
 ?>
