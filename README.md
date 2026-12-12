@@ -31,3 +31,4 @@ stock in, stock out, and inventory reports.
 Course: BSIT-2A
 Group: 03
 Project: Inventory Management System
+ambot ani
